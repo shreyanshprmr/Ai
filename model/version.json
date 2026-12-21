@@ -1,5 +1,5 @@
 {
-  "version": 1797847854,
+  "version": 1797849629,
   "model_file": "saturday_model.onnx",
   "tokenizer_file": "tokenizer.json"
 }
